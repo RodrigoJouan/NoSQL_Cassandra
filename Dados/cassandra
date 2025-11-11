@@ -1,0 +1,16 @@
+CREATE KEYSPACE IF NOT EXISTS cinema
+WITH replication = {'class': 'SimpleStrategy', 'replication_factor': 1};
+
+USE cinema;
+
+CREATE TABLE IF NOT EXISTS filmes (
+  id UUID PRIMARY KEY,
+  nome TEXT
+);
+
+CREATE TABLE IF NOT EXISTS avaliacoes (
+  id UUID PRIMARY KEY,
+  id_filme UUID,
+  nota Int,
+  data TIMESTAMP
+);

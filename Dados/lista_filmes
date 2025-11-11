@@ -1,0 +1,66 @@
+USE cinema;
+
+-- Inserção dos filmes
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Shawshank Redemption');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Godfather');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Dark Knight');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Godfather Part II');
+INSERT INTO filmes (id, nome) VALUES (uuid(), '12 Angry Men');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Schindler’s List');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Lord of the Rings: The Return of the King');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Pulp Fiction');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Good, the Bad and the Ugly');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Lord of the Rings: The Fellowship of the Ring');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Fight Club');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Inception');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Star Wars: Episode V – The Empire Strikes Back');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Matrix');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Goodfellas');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'One Flew Over the Cuckoo’s Nest');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Seven Samurai');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Se7en');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'City of God');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Silence of the Lambs');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'It’s a Wonderful Life');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Saving Private Ryan');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Green Mile');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Interstellar');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Parasite');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Prestige');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Departed');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Whiplash');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'The Intouchables');
+INSERT INTO filmes (id, nome) VALUES (uuid(), 'Gladiator');
+
+-- Inserção de avaliações aleatórias (nota e data)
+-- ⚠️ Substitua id_filme pelos UUIDs reais dos filmes inseridos acima se quiser manter integridade
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 8, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 7, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 8, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 8, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 7, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 8, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 7, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 8, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 6, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 8, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 7, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 9, toTimestamp(now()));
+INSERT INTO avaliacoes (id, id_filme, nota, data) VALUES (uuid(), uuid(), 10, toTimestamp(now()));
